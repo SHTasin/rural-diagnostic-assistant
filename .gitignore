@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+env/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Jupytext
+*.ipynb
+
+# Model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+checkpoints/
+weights/
+
+# Data
+*.csv
+*.h5
+*.hdf5
+*.tfrecord
+data/
+datasets/
+
+# Config with secrets
+kaggle.json
+*.env
+.env.*
+!*.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+wandb/
+runs/
+tensorboard/
+mlruns/
+
+# Reports
+reports/*.html
+reports/*.pdf
+
+# Temp
+temp/
+tmp/

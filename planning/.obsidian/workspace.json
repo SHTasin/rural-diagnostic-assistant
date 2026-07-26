@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "b55c09c97fea09c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "b85f09e664e5eee8",
+        "type": "tabs",
+        "dimension": 57.950907150480255,
+        "children": [
+          {
+            "id": "a166e190abd38757",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "src/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      },
+      {
+        "id": "e88ddf3a1bd34279",
+        "type": "tabs",
+        "dimension": 42.049092849519745,
+        "children": [
+          {
+            "id": "363b9aaa20ddf3af",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d4be804a02e858c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "be391554a1bd5c6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8b8a44ba753b87ed",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cb71901dd61a2802",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2bf0cf755bd4ca39",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "343d12fc810205b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b0fbf87448b9492",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1ccdd7cb9a129727",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "70d8f32adea5b7b5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a24c5ebce5a14be7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4114afacd34bf8a9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7ae3d14fa46cc0e2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "363b9aaa20ddf3af",
+  "lastOpenFiles": [
+    "07-appendix.md",
+    "08-submission-checklist.md",
+    "icon-based-navigation.md",
+    "10-features-inventory.md",
+    "src/README.md",
+    "src/app/streamlit_app.py",
+    "src/app",
+    "src/storage/database.py",
+    "src/storage/__init__.py",
+    "src/storage",
+    "src/evaluation/benchmark.py",
+    "README.md",
+    "src/evaluation/metrics.py",
+    "src/evaluation/__init__.py",
+    "src/evaluation",
+    "src/training/dataset.py",
+    "09-competition-rules-compliance.md",
+    "06-risk-assessment.md",
+    "05-evaluation-rubric.md",
+    "04-datasets-and-models.md",
+    "03-implementation-plan.md",
+    "02-solution-architecture.md",
+    "01-problem-deep-dive.md"
+  ]
+}
